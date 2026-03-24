@@ -1,0 +1,33 @@
+{
+    "api": {
+        "baseUrl": "https://fakestoreapi.com",
+        "endpoints": {
+            "products": "/products",
+            "singleProduct": "/products/{id}",
+            "categories": "/products/categories",
+            "productsByCategory": "/products/category/{category}"
+        }
+    },
+    "app": {
+        "name": "Fake Store",
+        "language": "ru",
+        "currency": "USD",
+        "currencySymbol": "$"
+    },
+    "ui": {
+        "productsPerPage": 20,
+        "searchDebounceMs": 300,
+        "animationDurationMs": 300
+    },
+    "messages": {
+        "loading": "Загрузка",
+        "loadProducts": "Загрузить товары",
+        "updateProducts": "Обновить товары",
+        "tryAgain": "Попробовать снова",
+        "searchPlaceholder": "Поиск по названию...",
+        "sortByPrice": "Сортировка по цене",
+        "noResults": "Товары не найдены",
+        "errorLoading": "Ошибка загрузки",
+        "errorDefault": "Произошла ошибка при загрузке данных"
+    }
+}
